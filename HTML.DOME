@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <tittle>My Zoo</tittle>
+ <style>
+
+  body {
+    front-family: Arial,sans-serif;
+    backround: aliceblue;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: 
+    #74a4fd;
+}
+
+#Zoo {
+    border: 2px solid #74a4fd;
+    width: 300px;
+    margin: 16px auto;
+    padding: 12px;
+    border-radius: 10px;
+    backround: aliceblue;
+.zone {
+
+border: 1px solid #ff5a43;
+
+margin: 6px 0;
+
+padding: 8px 12px;
+
+border-radius: 6px;
+
+text-align: left;
+
+}
+
+button {
+
+background: #ff5a43;
+
+color: white;
+
+padding: 10px 24px;
+
+border: none;
+
+border-radius: 20px;
+
+cursor: pointer;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>My Zoo</h1>
+
+<p>Use JavaScript and the DOM to add animals to each cage!</p>
+
+<!--
+
+DOM Tree: zoo is the parent element node.
+
+Zone divs are child element nodes. Animal names inside each span are text nodes.
+
+-->
+
+<div id="zoo">
+
+<div class="zone">Zone 1: <span id="zone1"></span></div>
+
+<div class="zone">Zone 2: <span id="zone2"></span></div>
+
+<div class="zone">Zone 3: <span id="zone3"></span></div>
+
+<div class="zone">Total Animals: <span id="total"></span></div>
+
+</div>
+
+<br>
+
+<button onclick="openZoo()">Open the Zoo!</button>
+
+<p id="zoo-status"></p>
+
+<script>
+
+function openZoo() {
+
+/* Task 1: Add your first animal to Zone 1 */
+
+document.getElementById("zone1").innerHTML = "Lion";
+
+/* Task 2: Add your second animal to Zone 2 */
+
+document.getElementById("zone2").innerHTML = "Elephant";
+
+/* Task 3: Add your third animal to Zone 3 */
+
+document.getElementById("zone3").innerHTML = "Penguin";
+
+/* Task 4: Show the total number of animals */
+
+document.getElementById("total").innerHTML = "3";
+
+/* Task 5: Change the zoo background colour */
+
+document.getElementById("zoo").style.backgroundColor = "lightgreen";
+
+/* Task 6: Use the document object to show the page title */
+
+document.getElementById("zoo-status").innerHTML = document.title + " is now open!";
+
+}
+
+</script>
+
+</body>
+
+</html>
+
+Ms. Reena Arora.Jun 24, 06:38 PM
+Profile Image
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+
+href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js">
+
+</script>
+
+<style>
+
+body {
+
+position: relative;
+
+}
+
+p {
+
+font-size: 18px;
+
+}
+
+#section1 {padding-top:50px;height:500px;color: white; background-color: orange;}
+
+#section2 {padding-top:50px;height:500px;color: green; background-color: white;}
+
+</style>
+
+</head>
+
+Ms. Reena Arora.Jun 1, 04:17 PM
+Profile Image
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<title>Bootstrap Jumbotron</title>
+
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+
+<script src=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+
+</script>
+
+</head>
+
+Ms. Reena Arora.May 23, 04:36 PM
+Profile Image
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Superhero Academy</title>
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<style>
+
+body {
+
+background-color: #0d0d1a;
+
+color: #f0f0f0;
+
+font-family: Arial, sans-serif;
+
+text-align: center;
+
+padding: 30px;
+
+}
+
+h1 { color: #ffc107; }
+
+h2 { color: #ffffff; margin-top: 30px; }
+
+h3 { color: #ffffff; }
+
+small { color: #aaaaaa; }
+
+dl { text-align: left; display: inline-block; }
+
+dt { color: #ffc107; font-weight: bold; }
+
+dd { color: #cccccc; }
+
+hr { border-color: #333333; }
+
+</style>
+
+</head>
+
+Ms. Reena Arora.May 6, 06:03 PM
+Profile Image
+content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+
+<script src=
+
+"https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+
+</script>
+
+Ms. Reena Arora.May 2, 06:04 PM
+<!DOCTYPE>
+
+<html lang="en">
+
+<head>
+
+<title>CSS Box Modle Example</title>
+
+<style type="text/CSS">
+
+.example2 {
+
+width: 220px;
+
+background-color: rgb(149, 203, 241);
+
+padding: 50px;
+
+border:5px solid black;
+
+margin: 100px 100px;}
+
+hr{
+
+background-color: rgb(252, 179, 235) }
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Box Modle Example</h1>
+
+<hr>
+
+<p class="example 2">My Continente Example 2</p>
+
+<hr style="width: 20%; height: 1px; color: rgb(200, 143, 244)">
+
+</body>
+
+</html>
+
+Nayana sitara kolluri.Apr 25, 06:49 PM
+Profile Image
+Profile Image
+ul li:hover {
+
+color: #4F8CC9;
+
+}
+
+/* :not(selector) Pseudo-class */
+
+p:not(:first-of-type) {
+
+text-decoration: underline;
+
+}
+
+a::after {
+
+content: "👩";
+
+}
+
+/* ::first-letter Pseudo-element */
+
+p::first-letter {
+
+font-size: 200%;
+
+color: #FF7B72;
+
+}
+
+Ms. Reena Arora.Apr 23, 07:26 PM
+Profile Image
+a::after {
+
+content: "👩";
+
+}
+
+/* ::first-letter Pseudo-element */
+
+p::first-letter {
+
+font-size: 200%;
+
+color: #FF7B72;
+
+}
+
+Ms. Reena Arora.Apr 23, 07:25 PM
+Profile Image
+body {
+
+font-family: 'Arial', sans-serif;
+
+background-color: #0D1117;
+
+color: #C9D1D9;
+
+}
+
+Ms. Reena Arora.Apr 23, 07:02 PM
+Profile Image
+https://code.visualstudio.com/Download
+
+Ms. Reena Arora.Feb 19, 11:16 AM
